@@ -1,0 +1,9 @@
+torch
+torchaudio
+soundfile
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+vastai
+git+https://github.com/k2-fsa/OmniVoice.git
